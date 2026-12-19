@@ -2,6 +2,9 @@
 
 Alle Versionen des AC EVO Modmanagers, die neueste oben.
 
+## v0.12 – Klarere Beschriftung
+- Der Knopf „Im Explorer zeigen“ in den Mod-Details heißt jetzt „Speicherort öffnen“.
+
 ## v0.11 – Updates mit fast einem Klick
 - Der Modmanager beobachtet den Download-Ordner, solange er läuft. Kommt eine neue Mod-Datei an, erkennt er, zu welchem Mod sie gehört, und bietet „Update für …“ an. Ein Klick installiert sie, die alte Version kommt vorher ins Backup.
 - Heißt die neue Datei anders als die alte, wird sie dem Mod zugeordnet, dessen Download-Seite zuletzt geöffnet wurde.
