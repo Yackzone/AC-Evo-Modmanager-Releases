@@ -2,6 +2,10 @@
 
 Alle Versionen des AC EVO Modmanagers, die neueste oben.
 
+## v0.13 – assettocorsamods.org
+- Die Update-Prüfung liest jetzt auch Mod-Seiten von assettocorsamods.org aus (z. B. „Current Mod Version: 3.0“).
+- Allgemein werden Angaben wie „Current Version“ oder „Latest Version“ besser erkannt, auch wenn sie auf der Seite fett oder anders formatiert sind.
+
 ## v0.12 – Klarere Beschriftung
 - Der Knopf „Im Explorer zeigen“ in den Mod-Details heißt jetzt „Speicherort öffnen“.
 
