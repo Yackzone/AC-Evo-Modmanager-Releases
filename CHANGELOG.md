@@ -1,0 +1,57 @@
+# Changelog
+
+Alle Versionen des AC EVO Modmanagers, die neueste oben.
+
+## v0.11 – Updates mit fast einem Klick
+- Der Modmanager beobachtet den Download-Ordner, solange er läuft. Kommt eine neue Mod-Datei an, erkennt er, zu welchem Mod sie gehört, und bietet „Update für …“ an. Ein Klick installiert sie, die alte Version kommt vorher ins Backup.
+- Heißt die neue Datei anders als die alte, wird sie dem Mod zugeordnet, dessen Download-Seite zuletzt geöffnet wurde.
+- Ganz neue Mods im Download-Ordner werden ebenfalls zum Installieren angeboten.
+- Neuer Knopf „Update herunterladen“, wenn ein Update verfügbar ist.
+- Das Beobachten lässt sich in den Einstellungen ausschalten. Bei .7z- und .rar-Archiven gibt es einen Hinweis, sie zu entpacken.
+
+## v0.10 – Lackierungen
+- Lackierungen (z. B. aus LiveryLab) werden erkannt und unter **Cars** angezeigt, mit eigenem Vorschaubild und dem Auto, zu dem sie gehören.
+- Behoben: Eine Lackierung landete unter Tools, und ihre `manifest.json` tauchte als eigener Eintrag auf.
+
+## v0.9 – Drag & Drop mit Ladeanzeige
+- Behoben: Beim Ziehen einer Datei ins Fenster blieb die Anzeige „Datei hier ablegen“ hängen.
+- Während ein Mod geprüft oder installiert wird, ist der Fensterinhalt unscharf und eine Ladeanimation läuft.
+
+## v0.8 – Mod-Ordner automatisch finden
+- Der Ordner „Gespeicherte Spiele“ wird direkt bei Windows abgefragt und auch gefunden, wenn er verschoben wurde (z. B. auf D: oder in OneDrive).
+- Wird kein Mods-Ordner gefunden, fragt das Programm beim Start danach.
+
+## v0.7 – Bilder von der Download-Seite, Link beim Installieren
+- Fehlt ein Vorschaubild, wird das Titelbild der hinterlegten Download-Seite geholt (z. B. modland.net).
+- Im Installationsfenster kann direkt die Download-Seite des Mods eingetragen werden. Version und Bild werden dann sofort geholt.
+
+## v0.6 – Fenster ohne Titelleiste, Bilder der Autos
+- Keine Windows-Titelleiste mehr. Minimieren, Maximieren und Schließen erscheinen, wenn die Maus in die rechte obere Ecke fährt.
+- Verschieben über Spielname oder Logo, Doppelklick maximiert, Größe ändern am rechten und unteren Rand.
+- Autos und Strecken zeigen gerenderte Bilder aus dem Zwischenspeicher von EvoForge, falls EvoForge installiert ist.
+
+## v0.5 – Update-Prüfung verbessert
+- Behoben: Nach dem Speichern eines neuen Links kam die Meldung, es sei keine Download-Seite hinterlegt.
+- Versionen von modland.net werden erkannt.
+- Die erste erfolgreiche Prüfung übernimmt die gefundene Version als installierte Version.
+
+## v0.4 – Mod-Liste eingerückt
+- Die Mod-Liste ist so weit eingerückt, dass die Ecke des Overlays nicht mehr in die Bilder ragt.
+
+## v0.3 – Bedienelemente in die linke Leiste
+- Alle Knöpfe, Suche, Filter und Übersicht sitzen in der linken Leiste auf der Overlay-Grafik.
+- Im transparenten Bereich stehen nur noch Spielname, Reiter und Mod-Liste, rechts die Details.
+
+## v0.2 – Design in Schwarz/Lila
+- Farben auf Schwarz und Lila umgestellt.
+- Ein eigenes Stream-Overlay, lila eingefärbt, dient als Rahmen des Fensters.
+
+## v0.1 – Erster Entwurf
+- Eigenständige .exe, keine Installation nötig.
+- Drei Reiter: **Maps**, **Cars**, **Tools**. Erkennt `.kspkg`-Pakete, entpackte Autos und Strecken, UI-Apps und EvoForge.
+- Mods aktivieren und deaktivieren.
+- Mods installieren per Knopf oder Drag & Drop (.zip, .kspkg oder Ordner), vorhandene Dateien kommen vorher ins Backup.
+- Mods entfernen (ins Backup) und Backups wiederherstellen.
+- Pro Mod: Download-Seite, installierte Version, Reiter und Notiz speichern.
+- Update-Prüfung über GitHub und Mod-Seiten. OverTake.gg blockiert automatische Abfragen.
+- Suche, Filter (Alle, Aktiv, Deaktiviert, Updates) und Sortierung.
