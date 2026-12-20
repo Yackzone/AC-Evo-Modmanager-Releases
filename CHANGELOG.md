@@ -2,6 +2,15 @@
 
 Alle Versionen des AC EVO Modmanagers, die neueste oben.
 
+## v0.16 – Rundentagebuch eingebaut
+- Neu: Oben rechts gibt es jetzt den Umschalter „MODS | RUNDENZEITEN“, im Stil des Content Managers.
+- Das Rundentagebuch ist jetzt Teil des Modmanagers. Solange er offen ist, wird jede Runde in AC EVO automatisch aufgezeichnet, ohne PowerShell-Fenster. Die Telemetrie wird nur gelesen.
+- Rundenzeiten-Ansicht im Schwarz-Lila-Design: Live-Ticker mit letzter Runde, Bestzeit, Sektoren und Großanzeige, Zeitenverlauf, Trainingseinheiten, Rundenliste und Bestzeiten-Tabelle.
+- Beim ersten Start werden die Runden aus dem bisherigen Rundentagebuch als Kopie übernommen. Der alte Ordner bleibt unverändert.
+- Unter „Daten“: CSV-Export, Datensicherung, Runden hinzufügen, Sicherung wiederherstellen und Datenordner öffnen. Bei jedem Start wird automatisch eine Sicherung angelegt (die letzten 20 bleiben).
+- Läuft das alte Rundentagebuch gleichzeitig, zeichnet der Modmanager nicht doppelt auf.
+- Dein Name fürs Rundentagebuch lässt sich in den Einstellungen ändern.
+
 ## v0.15 – Maximieren ohne Taskleiste
 - Behoben: Beim Maximieren hat das Fenster die Windows-Taskleiste überdeckt. Es füllt jetzt nur den freien Bereich des Bildschirms, auf dem es gerade ist.
 
