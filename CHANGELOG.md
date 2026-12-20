@@ -2,6 +2,12 @@
 
 Alle Versionen des AC EVO Modmanagers, die neueste oben.
 
+## v0.21 – Zuverlässigere Update-Erkennung
+
+- Manuell ausgewählte Dateien bleiben auch nach einem Klick auf „Update herunterladen“ manuelle Updates.
+- Automatische Zuordnungen gelten einmalig für den passenden Download und verfallen nach 30 Minuten. Bei geänderten Dateien muss die Installation neu gestartet werden.
+- Die lokal erkannte Version hat Vorrang. Eine fehlgeschlagene oder ergebnislose Online-Prüfung bestätigt ein Update nicht mehr als aktuell.
+
 ## v0.20 – Updates gelten wieder automatisch als aktuell
 - Wird ein Update über „Update herunterladen“ bzw. den Download-Ordner installiert, gilt der Mod danach automatisch als aktuell. Dafür wird die Download-Seite kurz neu geprüft.
 - Bei Updates aus anderen Quellen (Datei von Hand gewählt) bleibt es wie in v0.19: Ohne erkannte Version kannst du den Stand mit „Als aktuell markieren“ bestätigen.
