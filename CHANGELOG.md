@@ -2,6 +2,13 @@
 
 Alle Versionen des AC EVO Modmanagers, die neueste oben.
 
+## v0.22 – Mehrfachinstallation, Speicherplatz und Backups
+
+- Mehrere Dateien auf einmal auswählen oder ins Fenster ziehen. Die Vorschau zeigt Updates, Konflikte und die entpackte Größe. Eine fehlerhafte Datei hält die übrigen Installationen nicht auf.
+- Unter „Speicherplatz“ siehst du die Belegung nach Kategorie, deaktivierte Mods, Backups und freien Platz auf dem ACE-Laufwerk.
+- Backups sind nach Mod gruppiert. Neue Sicherungen zeigen den Grund und die bisherige Version, wenn bekannt. Du kannst Sicherungen schützen und mehrere nach Bestätigung endgültig löschen.
+- Die optionale Bereinigung behält die drei neuesten ungeschützten Update-Backups je Mod. Sie ist standardmäßig ausgeschaltet und berücksichtigt nur eindeutig zugeordnete Update-Backups ab v0.22.
+
 ## v0.21 – Zuverlässigere Update-Erkennung
 
 - Manuell ausgewählte Dateien bleiben auch nach einem Klick auf „Update herunterladen“ manuelle Updates.
