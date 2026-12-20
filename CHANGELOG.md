@@ -2,6 +2,9 @@
 
 Alle Versionen des AC EVO Modmanagers, die neueste oben.
 
+## v0.15 – Maximieren ohne Taskleiste
+- Behoben: Beim Maximieren hat das Fenster die Windows-Taskleiste überdeckt. Es füllt jetzt nur den freien Bereich des Bildschirms, auf dem es gerade ist.
+
 ## v0.14 – Mehr Mod-Seiten
 - Die Update-Prüfung liest jetzt auch crashmods.com („Mod version: V1.2“) und acmods.net aus. Steht auf einer Seite keine Version, wird das Änderungsdatum der Seite genutzt.
 - Angaben zur Spielversion (z. B. „game version: 0.9.x“) werden nicht mehr fälschlich als Mod-Version erkannt.
