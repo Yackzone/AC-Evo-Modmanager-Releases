@@ -2,6 +2,11 @@
 
 Alle Versionen des AC EVO Modmanagers, die neueste oben.
 
+## v0.18 – Eigenes Icon
+- Neues App-Icon für die .exe, die Taskleiste und oben links in der Leiste.
+- Die „AC“-Kachel neben „Assetto Corsa EVO“ ist entfernt.
+- Ist der Modmanager zweimal offen, zeigt das zweite Fenster jetzt richtig an, dass schon im ersten aufgezeichnet wird.
+
 ## v0.17 – Kompaktere Rundenzeiten
 - Der Inhalt der Rundenzeiten-Ansicht ist um etwa 20 % kleiner, damit mehr auf einen Blick passt.
 
