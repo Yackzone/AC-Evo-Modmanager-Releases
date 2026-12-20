@@ -2,6 +2,10 @@
 
 Alle Versionen des AC EVO Modmanagers, die neueste oben.
 
+## v0.20 – Updates gelten wieder automatisch als aktuell
+- Wird ein Update über „Update herunterladen“ bzw. den Download-Ordner installiert, gilt der Mod danach automatisch als aktuell. Dafür wird die Download-Seite kurz neu geprüft.
+- Bei Updates aus anderen Quellen (Datei von Hand gewählt) bleibt es wie in v0.19: Ohne erkannte Version kannst du den Stand mit „Als aktuell markieren“ bestätigen.
+
 ## v0.19 – Stabilitätsupdate
 
 - Installationen werden zuerst vollständig in einem temporären Ordner vorbereitet. Fehlen geplante Dateien im ZIP, bleibt die installierte Version erhalten.
