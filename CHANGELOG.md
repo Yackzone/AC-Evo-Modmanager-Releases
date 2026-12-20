@@ -2,6 +2,16 @@
 
 Alle Versionen des AC EVO Modmanagers, die neueste oben.
 
+## v0.19 – Stabilitätsupdate
+
+- Installationen werden zuerst vollständig in einem temporären Ordner vorbereitet. Fehlen geplante Dateien im ZIP, bleibt die installierte Version erhalten.
+- Bei Fehlern während des Dateitauschs macht der Modmanager bereits ausgeführte Verschiebungen rückgängig. Das gilt auch beim Wiederherstellen von Backups.
+- Deaktivierte Mods bleiben nach Updates deaktiviert.
+- Neue Backups unterscheiden vollständige Mod-Ordner von Teilbackups. Beim Zurückwechseln werden auch neu hinzugekommene Dateien im Mod-Ordner gesichert. Ältere Backups bleiben dateiweise nutzbar.
+- Online gefundene Versionsnummern werden nur nach Bestätigung als installiert übernommen.
+- Das Rundentagebuch koordiniert Aufzeichnung, Import und Wiederherstellung. Es meldet fehlerhafte Zeilen und schützt neue Runden nach abgebrochenen Einträgen.
+- Geschlossene Installationsdialoge geben ihre Installationspläne frei.
+
 ## v0.18 – Eigenes Icon
 - Neues App-Icon für die .exe, die Taskleiste und oben links in der Leiste.
 - Die „AC“-Kachel neben „Assetto Corsa EVO“ ist entfernt.
