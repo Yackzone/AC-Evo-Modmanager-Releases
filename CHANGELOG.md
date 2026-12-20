@@ -2,6 +2,11 @@
 
 Alle Versionen des AC EVO Modmanagers, die neueste oben.
 
+## v0.14 – Mehr Mod-Seiten
+- Die Update-Prüfung liest jetzt auch crashmods.com („Mod version: V1.2“) und acmods.net aus. Steht auf einer Seite keine Version, wird das Änderungsdatum der Seite genutzt.
+- Angaben zur Spielversion (z. B. „game version: 0.9.x“) werden nicht mehr fälschlich als Mod-Version erkannt.
+- Getestet mit modland.net, assettocorsamods.org, crashmods.com, acmods.net und GitHub. OverTake.gg und Nexus Mods blockieren automatische Abfragen.
+
 ## v0.13 – assettocorsamods.org
 - Die Update-Prüfung liest jetzt auch Mod-Seiten von assettocorsamods.org aus (z. B. „Current Mod Version: 3.0“).
 - Allgemein werden Angaben wie „Current Version“ oder „Latest Version“ besser erkannt, auch wenn sie auf der Seite fett oder anders formatiert sind.
