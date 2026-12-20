@@ -2,6 +2,9 @@
 
 Alle Versionen des AC EVO Modmanagers, die neueste oben.
 
+## v0.17 – Kompaktere Rundenzeiten
+- Der Inhalt der Rundenzeiten-Ansicht ist um etwa 20 % kleiner, damit mehr auf einen Blick passt.
+
 ## v0.16 – Rundentagebuch eingebaut
 - Neu: Oben rechts gibt es jetzt den Umschalter „MODS | RUNDENZEITEN“, im Stil des Content Managers.
 - Das Rundentagebuch ist jetzt Teil des Modmanagers. Solange er offen ist, wird jede Runde in AC EVO automatisch aufgezeichnet, ohne PowerShell-Fenster. Die Telemetrie wird nur gelesen.
