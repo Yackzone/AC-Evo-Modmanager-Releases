@@ -2,6 +2,15 @@
 
 Alle Versionen des AC EVO Modmanagers, die neueste oben.
 
+## v0.23 – Fahren, Dashboard und Challenges
+
+- AC EVO über Steam starten, Desktop oder VR wählen und eigene Startprofile mit zusätzlichen Parametern speichern.
+- Persönliche Statistik und letzte Fahrt im Dashboard ansehen. Der durchsuchbare Katalog ergänzt das Rundentagebuch optional um einen lokalen JSON-Import.
+- Trainingsziele aus eigenen Zeiten ableiten, etwa 0,250 oder 0,500 Sekunden schneller fahren, drei saubere Runden schaffen oder fünf Runden innerhalb einer Sekunde bleiben.
+- Startparameter werden beim Speichern geprüft. Einmalig geänderte Optionen lassen das gespeicherte Profil unverändert.
+- Während der Modmanager Moddateien verschiebt oder installiert, meldet der Launcher, dass der Start warten muss.
+- Weniger Hintergrundarbeit bei der Modverwaltung. Die Statusanzeige kopiert keine Rundenlisten mehr und das Speichern von Startprofilen schreibt die Moddaten nicht erneut.
+
 ## v0.22 – Mehrfachinstallation, Speicherplatz und Backups
 
 - Mehrere Dateien auf einmal auswählen oder ins Fenster ziehen. Die Vorschau zeigt Updates, Konflikte und die entpackte Größe. Eine fehlerhafte Datei hält die übrigen Installationen nicht auf.
