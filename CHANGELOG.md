@@ -1,6 +1,53 @@
 # Changelog
 
-Alle Versionen des AC EVO Modmanagers, die neueste oben.
+Alle Versionen von ACEM (bis v0.24: AC EVO Modmanager), die neueste oben.
+
+## v0.25 – ACEM
+
+Erste Version unter dem neuen Namen. Sie enthält alles seit v0.23, v0.24 war eine interne Zwischenversion.
+
+**Neuer Name, neue Oberfläche**
+
+- Aus dem AC EVO Modmanager wird **ACEM – Assetto Corsa EVO Manager**, mit neuem Logo, neuem Symbol und komplett neuer Oberfläche. Mods, Angaben, Backups, Startprofile und Rundenzeiten bleiben erhalten.
+- Oberfläche auf Deutsch, Englisch oder Spanisch, umschaltbar ohne Neustart. Die Rundenzeiten gibt es vorerst nur auf Deutsch.
+- Tabelle oder Karten, Mehrfachauswahl, Bedienung per Tastatur und eine Suche, die auch Befehle findet. Mit 1.500 Test-Mods bleibt die Liste flüssig.
+- Vorschaubilder kommen aus deinen eigenen Mod- und Spieldateien. EvoForge und Internet sind dafür nicht nötig.
+
+**Session: Auswahl direkt ans Spiel übergeben**
+
+- Fahrzeug, Strecke und Bedingungen in ACEM wählen, „AC EVO starten“ stellt sie im Spiel ein. Das geht für Training (Dauer, Uhrzeit, Wetter, Grip, Zeitmultiplikator) und schnelles Rennen (Runden, Gegner, Startplatz, KI-Stärke und Verhalten). Losfahren musst du im Spiel selbst.
+- **Technische Daten bei der Fahrzeugauswahl:** Leistung in PS, Gewicht, Drehmoment und auf Wunsch mehr, gelesen aus deinem Spiel.
+- **Ausführung und Lackierung wählen**, mit den Namen aus dem Spiel und passendem Vorschaubild. „Lackierung offen“ lässt sie, wie sie ist.
+- **Eine Karte je Strecke:** Das Layout wählst du darunter in der Liste. Die Suche findet auch Layoutnamen wie „Indy“.
+- **Sessions** speichern Fahrzeug, Strecke, Bedingungen und Startoptionen unter einem Namen. Fehlt etwas oder ist ein Mod aus, steht das direkt dabei.
+
+**Spielintegration**
+
+- Für die Übergabe erstellt ACEM ein eigenes Mod-Paket auf deinem PC, aus deiner Spielinstallation und passend zu deinen Mods. Im Download steckt kein Spielcode, Originaldateien werden nur gelesen. Ändern sich deine Mods, passt ACEM das Paket selbst an.
+- Neben „AC EVO starten“ steht jetzt immer, wie es um die Spielintegration steht. Ein Klick erklärt, was los ist, was es für dich bedeutet und was du tun kannst.
+- Grün wird die Anzeige nur, wenn das Spiel das Laden oder die Übernahme bestätigt hat. Ein vorzeitig beendeter Start gilt nicht als Fehler der Spielintegration. Ursachen sind als bestätigt, vermutet oder unbekannt gekennzeichnet.
+- **Eine Auswahl gilt nur für genau einen Spielstart.** Scheitert er, endet er vor der Übernahme oder schließt du ACEM vorher, nimmt ACEM die Auswahl zurück. Ein späterer Start über Steam übernimmt keine alte Auswahl.
+- Ersetzt ein anderer Mod dieselbe Spieldatei, etwa der ACE UI App Loader, entscheidest du über den Vorrang. Ein unbekanntes Paket mit demselben Namen ersetzt ACEM nur nach deiner Bestätigung und mit Sicherungskopie.
+- Mit „Beim Spielstart übernehmen“ lässt sich die Übergabe abschalten. Ist sie gerade nicht möglich, kannst du trotzdem starten.
+
+**Mods**
+
+- **Modprofile** merken sich, welche Mods an sind, und schalten sie zusammen um, ohne Dateien zu kopieren. Vorher siehst du, was sich ändert, danach geht es mit „Rückgängig“ zurück. Geht unterwegs etwas schief, stellt ACEM den vorherigen Zustand wieder her.
+- **Dateien ins Fenster ziehen** klappt jetzt auch mit Umlauten, # oder %20 im Namen, und abgelegte ZIP-Dateien öffnen sich nicht mehr in Windows. Dateien aus einem geöffneten ZIP-Fenster lehnt ACEM mit einer klaren Meldung ab.
+- Entfernen und Umschalten lassen sich mit „Rückgängig“ zurücknehmen. Beim Entfernen mehrerer Mods fragt ACEM vorher nach. Entfernte Mods liegen wie bisher im Backup.
+- Solange AC EVO läuft, sind Änderungen an Mods gesperrt.
+- Leere Ordner im Mods-Ordner zählen nicht mehr als Mod.
+
+**Weitere Korrekturen**
+
+- Nach einem abgebrochenen Start kannst du sofort neu starten. Bisher hieß es noch bis zu 30 Sekunden „AC EVO läuft bereits“.
+- Kann ACEM beim Schließen nicht speichern, fragt es nach, auch bei Alt+F4.
+- Die Lizenzen der mitgelieferten Bibliotheken, Schriften und Symbole stehen in den Einstellungen unter „Über ACEM“.
+
+**Entfallen**
+
+- **VR-Start:** Er ist nicht verlässlich getestet und deshalb vorerst ausgebaut. ACEM startet AC EVO auf dem Desktop. Gespeicherte VR-Startprofile bleiben erhalten, werden aber nicht angezeigt.
+- Trainingsziele (Challenges) und der JSON-Import des Katalogs aus v0.23.
 
 ## v0.23 – Fahren, Dashboard und Challenges
 
