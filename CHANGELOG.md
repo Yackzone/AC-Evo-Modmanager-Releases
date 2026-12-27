@@ -2,6 +2,10 @@
 
 Alle Versionen von ACEM (bis v0.24: AC EVO Modmanager), die neueste oben.
 
+## v0.27 – Ladebildschirm
+
+- **Ladebildschirm:** Mit dem neuen Haken „Ladebildschirm zeigen“ neben „AC EVO starten“ siehst du Fahrzeug, Strecke, Session und deine Bestzeit, während AC EVO startet und lädt. Der Balken folgt den Meldungen des Spiels, die Bilder kommen aus deiner eigenen Installation. Er schließt sich in der Box, ohne „Session gleich starten“ schon nach der Übernahme, dazu bei einem Fehler, per Klick und spätestens nach 90 Sekunden. Der Haken ist anfangs aus.
+
 ## v0.26 – Session gleich starten
 
 - **Session gleich starten:** Mit dem neuen Haken neben „AC EVO starten“ lädt AC EVO nach der Übernahme sofort die Strecke, im Training und im schnellen Rennen. „Drive“ in der Box drückst du selbst, vorher kannst du dort noch das Setup einstellen. Der Haken ist anfangs aus.
