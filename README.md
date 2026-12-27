@@ -8,7 +8,7 @@ Dieses Repository enthält die Downloads und Versionshinweise. Der Quellcode ist
 
 ## Download
 
-Die neueste Version gibt es unter [Releases](../../releases/latest): `ACEM-v0.25.exe` herunterladen und starten. Keine Installation nötig. Windows SmartScreen kann beim ersten Start nachfragen, weil die EXE nicht signiert ist.
+Die neueste Version gibt es unter [Releases](../../releases/latest): `ACEM-v0.26.exe` herunterladen und starten. Keine Installation nötig. Windows SmartScreen kann beim ersten Start nachfragen, weil die EXE nicht signiert ist.
 
 **Umstieg vom AC EVO Modmanager:** Einfach die neue EXE starten. Mods, Notizen, Backups, Startprofile und Rundenzeiten sind sofort da, die alte EXE kannst du löschen.
 
@@ -16,7 +16,7 @@ Die neueste Version gibt es unter [Releases](../../releases/latest): `ACEM-v0.25
 
 - Fahrzeug, Ausführung, Lackierung, Strecke und Layout wählen, mit Leistung, Gewicht und Drehmoment aus deinem Spiel
 - Training mit Dauer, Uhrzeit, Wetter und Grip oder schnelles Rennen mit Runden, Gegnern, Startplatz und KI-Stärke
-- „AC EVO starten“ stellt deine Auswahl im Spiel ein. Losfahren musst du dort selbst
+- „AC EVO starten“ stellt deine Auswahl im Spiel ein. Mit dem Haken „Session gleich starten“ lädt AC EVO danach sofort die Strecke, „Drive“ in der Box drückst du selbst
 - Die Spielintegration dafür erstellt ACEM auf deinem PC aus deiner eigenen Spielinstallation. Die Anzeige neben dem Startknopf sagt dir, ob deine Auswahl angekommen ist
 
 ## Mods

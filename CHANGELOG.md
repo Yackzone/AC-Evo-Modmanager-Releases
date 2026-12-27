@@ -2,6 +2,11 @@
 
 Alle Versionen von ACEM (bis v0.24: AC EVO Modmanager), die neueste oben.
 
+## v0.26 – Session gleich starten
+
+- **Session gleich starten:** Mit dem neuen Haken neben „AC EVO starten“ lädt AC EVO nach der Übernahme sofort die Strecke, im Training und im schnellen Rennen. „Drive“ in der Box drückst du selbst, vorher kannst du dort noch das Setup einstellen. Der Haken ist anfangs aus.
+- **Rückmeldung:** Die Spielintegration zeigt, ob die Session gestartet ist, und sagt Bescheid, wenn AC EVO den Start nicht bestätigt. ACEM versucht den Start je Klick nur einmal. Zurück im Hauptmenü startet nichts von selbst neu.
+
 ## v0.25 – ACEM
 
 Erste Version unter dem neuen Namen. Sie enthält alles seit v0.23, v0.24 war eine interne Zwischenversion.
