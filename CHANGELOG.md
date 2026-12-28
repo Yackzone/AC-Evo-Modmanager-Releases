@@ -2,6 +2,19 @@
 
 Alle Versionen von ACEM (bis v0.24: AC EVO Modmanager), die neueste oben.
 
+## v0.28 – Stabilität
+
+- **ACEM startet auch mit beschädigten Dateien.** Notizen, Links, Einstellungen, Profile und Sessions haben jetzt einen vorigen Stand als Reserve. Ein beschädigtes Original bleibt mit der Endung `.defekt` erhalten, und ACEM sagt beim Start, was betroffen ist.
+- **Gesperrte Dateien:** Hält ein Virenscanner oder OneDrive eine Datei kurz fest, versucht ACEM es noch einmal und überschreibt nichts. Das gilt auch für die Reserve. Was du währenddessen änderst, meldet ACEM als „Noch nicht gespeichert“ und speichert es, sobald die Datei wieder frei ist.
+- **Mods mit defekter Infodatei** blockieren die Liste nicht mehr. Der Mod bleibt sichtbar und zeigt einen Hinweis.
+- **Rundenzeiten:** Eine beschädigte Zeile kostet nur diese eine Runde, alle anderen bleiben da.
+- **Export und Datensicherung** der Runden sagen jetzt, wenn das Speichern nicht geklappt hat, zum Beispiel weil die Datei noch in Excel offen ist. Der vorige Stand der Datei bleibt dann erhalten. Die CSV-Datei hat keine Leerzeilen mehr. Andere Dateien im Zielordner bleiben unberührt.
+- **Fehlerprotokoll:** Fehler stehen in `%APPDATA%\AC-Evo-Modmanager\fehlerprotokoll.txt`, ohne deinen Windows-Benutzernamen. Die Datei bleibt auf deinem PC.
+- **ACEM läuft nur noch einmal.** Startest du es ein zweites Mal, kommt das offene Fenster nach vorn. So überschreiben sich zwei Fenster nicht mehr gegenseitig.
+- **Rundenzeiten im Rennen:** Die letzte Runde wird jetzt gespeichert. Und Runde 1 zählt nicht mehr als ungültig, nur weil AC EVO vor der Ampel „ungültig“ meldet. Echte Verstöße bleiben ungültig. Meldet AC EVO im Ziel keine neue Zeit, steht die Runde als „unklar“ da und zählt nie als Bestzeit.
+- **Ladebildschirm:** Schließt er sich, liegt AC EVO vorn und nicht mehr das Fenster von ACEM. Hat beim Start ein anderes Programm den Fokus, verdeckt er das Hauptmenü des Spiels jetzt trotzdem. Ein Klick zeigt erst nur einen Hinweis, der zweite schließt ihn. Esc schließt weiter sofort. Der Haken neben „AC EVO starten“ ist weg: Der Ladebildschirm ist jetzt für alle an und lässt sich in den Einstellungen unter „Automatisch“ ausschalten.
+- **Einstellungen:** Die Seite springt beim Ändern nicht mehr nach oben.
+
 ## v0.27 – Ladebildschirm
 
 - **Ladebildschirm:** Mit dem neuen Haken „Ladebildschirm zeigen“ neben „AC EVO starten“ siehst du Fahrzeug, Strecke, Session und deine Bestzeit, während AC EVO startet und lädt. Der Balken folgt den Meldungen des Spiels, die Bilder kommen aus deiner eigenen Installation. Er schließt sich in der Box, ohne „Session gleich starten“ schon nach der Übernahme, dazu bei einem Fehler, per Klick und spätestens nach 90 Sekunden. Der Haken ist anfangs aus.
