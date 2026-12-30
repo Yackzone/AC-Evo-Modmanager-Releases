@@ -2,6 +2,22 @@
 
 Alle Versionen von ACEM (bis v0.24: AC EVO Modmanager), die neueste oben.
 
+## v0.30 – Neue Session-Seite
+
+- **Auto und Strecke:** Beide Karten sind jetzt ganz anklickbar und heben sich hervor, wenn du mit der Maus oder der Tastatur darauf bist. Sie zeigen Ausführung, Leistung und Lackierung, deine Runden und die Bestzeit mit genau diesem Auto.
+- **„AC EVO starten“** steht auf jeder Seite oben rechts, daneben der Stand des Spiels.
+- **Spielintegration** steht auf jeder Seite unten links mit ihrem echten Stand, zum Beispiel „Bereit“, „Eingerichtet“, „Wird eingerichtet“, „Entfernt“ oder „Übernahme aus“. Ein Klick zeigt die Einzelheiten.
+- **Sessions:** Eine eigene Leiste zeigt alle gespeicherten Sessions mit Auto, Strecke, Einstellungen und Notiz. Der Filter durchsucht das alles. „Laden“ öffnet eine Session und holt bei der geöffneten den gespeicherten Stand zurück. Das Datum steht im Format der gewählten Sprache.
+- **Speichern:** Es gibt nur die Knöpfe, die gerade passen. Neu: „Speichern“ mit einem Vorschlag für den Namen. Geändert: „Überschreiben“ und „Als neue speichern“. Unverändert: keiner davon.
+- **Training:** Datum, Startzeit, Zeitfaktor, Grip und Wetter stehen kompakter zusammen, das Wetter mit eigenem Bild. Die Notiz öffnet sich in einem Fenster und darf mehrere Zeilen haben.
+- **Auto- und Streckenwahl:** Vorschaubilder lädt ACEM erst, wenn sie zu sehen sind. Gehst du Lackierungen, Ausführungen oder Layouts durch, wechselt nur das Vorschaubild im Menü, zusammen mit abweichenden Werten wie PS oder Streckenlänge. Die Karte dahinter zeigt erst den gewählten Eintrag. Das alte Bild bleibt stehen, bis das neue da ist. Zweimal schnell Esc beim Suchen ergibt keinen Fehler mehr.
+- **Klicks und Fokus:** Der erste Klick nach einer Eingabe wirkt sofort. Beim Tippen verschiebt sich die Seite nicht mehr. Nach „Beim Spielstart übernehmen“ bleibt der Tastaturfokus auf dem Haken.
+- **Mod-Autos ohne schwarzen Kasten:** Viele Mods liefern ihr Autobild mit schwarzem Hintergrund. Im Ladebildschirm steht das Auto jetzt frei wie die Originale. Ist es selbst fast schwarz und der Umriss deshalb unsicher, zeigt ACEM es in einem schrägen Rahmen. Auf der Session-Seite geht das Schwarz in der Karte auf. Die Dateien der Mods bleiben unverändert.
+- **Ladebildschirm schließen:** Unter „Noch mal klicken zum Schließen“ läuft eine lila Leiste ab. Ist sie weg, zählt der nächste Klick wieder als erster. Esc schließt weiterhin sofort.
+- **Dein Name über den Rundenzeiten:** ACEM zeigt dort groß deinen Nickname und klein darunter Vor- und Nachname. Er kommt aus deinem Fahrerprofil in AC EVO, das ACEM nur liest. In den Einstellungen kannst du einen eigenen Namen eintragen und jederzeit zum Namen aus dem Spiel zurück. In CSV und Sicherungen steht kein Name.
+- **Streckenname im Ladebildschirm:** Beim ersten Start nach dem Öffnen von ACEM war er kleiner als danach. Jetzt hat er sofort die richtige Größe. Lange Namen wie „Sebring International Raceway“ sind jetzt gut lesbar, vorher schoben sich ihre Buchstaben ineinander. Auch der letzte Buchstabe ist nicht mehr angeschnitten.
+- **Rundenzeiten auf Englisch und Spanisch:** Der ganze Bereich folgt jetzt der gewählten Sprache, auch Meldungen, Rückfragen, Datum und Zahlen. Rundenzeiten und Abstände stehen überall mit Punkt (1:33.200). Gespeicherte Runden, CSV und Sicherungen bleiben unverändert.
+
 ## v0.29 – Willkommen und sichere Mods
 
 - **Willkommensbildschirm:** Wer ACEM zum ersten Mal öffnet, sieht, ob AC EVO und der Mods-Ordner gefunden wurden, kann einen anderen Ordner wählen und legt Standardprofil, Download-Hinweise und Spielintegration selbst fest. Gespeichert wird erst mit „Los geht’s“. „Später einrichten“ merkt sich ACEM. Wer ACEM schon nutzt, sieht ihn nach dem Update nicht. In den Einstellungen lässt er sich jederzeit öffnen, dort ändert sich nur, was du änderst. Die Fahrzeugbilder kommen aus deiner eigenen Spielinstallation. ACEM liefert keine mit.

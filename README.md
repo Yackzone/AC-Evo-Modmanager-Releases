@@ -2,13 +2,13 @@
 
 Verwaltet deine Mods für **Assetto Corsa EVO** unter Windows, bereitet Training und Rennen vor und zeichnet deine Rundenzeiten auf. Bis v0.23 hieß das Programm „AC EVO Modmanager“. Oberfläche auf Deutsch, Englisch und Spanisch.
 
-*Mod manager, session launcher and lap logbook for Assetto Corsa EVO. The interface is available in English, German and Spanish. Download `ACEM-v0.29.exe` from [Releases](../../releases/latest) and run it, no installation needed. A welcome screen guides you through the setup when you start ACEM for the first time.*
+*Mod manager, session launcher and lap logbook for Assetto Corsa EVO. The interface is available in English, German and Spanish. Download `ACEM-v0.30.exe` from [Releases](../../releases/latest) and run it, no installation needed. A welcome screen guides you through the setup when you start ACEM for the first time.*
 
 Dieses Repository enthält die Downloads und Versionshinweise. Der Quellcode ist nicht öffentlich.
 
 ## Download
 
-Die neueste Version gibt es unter [Releases](../../releases/latest): `ACEM-v0.29.exe` herunterladen und starten. Keine Installation nötig. Windows SmartScreen kann beim ersten Start nachfragen, weil die EXE nicht signiert ist.
+Die neueste Version gibt es unter [Releases](../../releases/latest): `ACEM-v0.30.exe` herunterladen und starten. Keine Installation nötig. Windows SmartScreen kann beim ersten Start nachfragen, weil die EXE nicht signiert ist.
 
 **Beim ersten Start** zeigt der Willkommensbildschirm, ob ACEM das Spiel und deinen Mods-Ordner gefunden hat. Dort legst du die wichtigsten Einstellungen fest. Gespeichert wird erst mit „Los geht’s“.
 
@@ -18,9 +18,11 @@ Die neueste Version gibt es unter [Releases](../../releases/latest): `ACEM-v0.29
 
 - Fahrzeug, Ausführung, Lackierung, Strecke und Layout wählen, mit Leistung, Gewicht und Drehmoment aus deinem Spiel
 - Training mit Dauer, Uhrzeit, Wetter und Grip oder schnelles Rennen mit Runden, Gegnern, Startplatz und KI-Stärke
-- „AC EVO starten“ stellt deine Auswahl im Spiel ein, wenn „Beim Spielstart übernehmen“ an ist. Bei einer neuen Installation schaltest du das selbst ein. Mit dem Haken „Session gleich starten“ lädt AC EVO danach sofort die Strecke, „Drive“ in der Box drückst du selbst
+- Eigene Auswahlfenster für Auto und Strecke mit Suche. Beim Durchgehen von Lackierungen, Ausführungen und Layouts zeigt ACEM gleich das passende Vorschaubild
+- Sessions mit Namen und Notiz speichern, filtern und mit einem Klick laden
+- „AC EVO starten“ steht auf jeder Seite oben rechts und stellt deine Auswahl im Spiel ein, wenn „Beim Spielstart übernehmen“ an ist. Bei einer neuen Installation schaltest du das selbst ein. Mit dem Haken „Session gleich starten“ lädt AC EVO danach sofort die Strecke, „Drive“ in der Box drückst du selbst
 - Ein Ladebildschirm zeigt Fahrzeug, Strecke, Session und deine Bestzeit, bis du in der Box bist. In den Einstellungen lässt er sich ausschalten
-- Die Spielintegration dafür erstellt ACEM auf deinem PC aus deiner eigenen Spielinstallation. Die Anzeige neben dem Startknopf sagt dir, ob deine Auswahl angekommen ist. In den Einstellungen kannst du sie jederzeit wieder entfernen
+- Die Spielintegration dafür erstellt ACEM auf deinem PC aus deiner eigenen Spielinstallation. Die Anzeige unten links sagt dir, ob deine Auswahl angekommen ist. In den Einstellungen kannst du sie jederzeit wieder entfernen
 
 ## Mods
 
@@ -34,12 +36,14 @@ Die neueste Version gibt es unter [Releases](../../releases/latest): `ACEM-v0.29
 
 - Solange ACEM offen ist, wird jede Runde automatisch aufgezeichnet, inklusive Sektorzeiten und Gültigkeit
 - Live-Ticker mit Großanzeige, Zeitenverlauf, Trainingseinheiten und Bestzeiten je Auto und Strecke
-- Export als CSV, Datensicherung und Wiederherstellen (vorerst nur auf Deutsch)
+- Dein Name darüber kommt aus deinem Fahrerprofil in AC EVO, ACEM liest ihn nur. In den Einstellungen kannst du einen eigenen eintragen
+- Export als CSV, Datensicherung und Wiederherstellen, ohne deinen Namen
 
 ## Bekannte Einschränkungen
 
 - Kein VR-Start, er ist noch nicht verlässlich getestet
 - Beim schnellen Rennen bleiben Wetter, Grip und Uhrzeit, wie sie im Spiel eingestellt sind
+- Ausführungen und Lackierungen von Mod-Fahrzeugen sind noch nicht gezielt im Spiel geprüft
 - ACE UI App Loader und Spielintegration ersetzen dieselbe Spieldatei, nur eines von beiden kann wirken
 - Mods verschiebt ACEM nur innerhalb eines Laufwerks. Liegt einer der Mod-Ordner auf einem anderen, sagt ACEM das und ändert nichts
 
