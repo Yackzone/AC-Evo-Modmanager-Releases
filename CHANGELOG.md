@@ -2,6 +2,16 @@
 
 Alle Versionen von ACEM (bis v0.24: AC EVO Modmanager), die neueste oben.
 
+## v0.31 – Besser geschützt bei Abbrüchen
+
+- **Neue ACEM-Version:** Der Hinweis steht jetzt auch links in der Leiste über „Spielintegration“, in Lila und auf jeder Seite. Ein Klick öffnet die Release-Seite, ACEM lädt weiterhin nichts selbst. Mit dem X blendest du ihn für genau diese Version aus, bei der nächsten kommt er wieder. In den Einstellungen bleibt er stehen.
+- **Fahrername:** ACEM liest bei jeder Abfrage nach, welches Fahrerprofil in AC EVO aktiv ist. So fällt ein Wechsel auch dann auf, wenn die Datei danach genauso groß ist und denselben Zeitstempel hat.
+- **Logo:** Es ist jetzt auch bei eingeklappter Seitenleiste ganz zu sehen. Bisher lag das Suchfeld darüber.
+- **Backup nach einem Absturz:** Endet ACEM mitten beim Installieren, Ersetzen, Entfernen oder Zurückholen, steht das Backup danach mit „Nicht abgeschlossen“ in der Liste. Sind alle Teile des alten Mods noch da, kannst du es zurückholen. Bisher lehnte ACEM es als „leer oder unvollständig“ ab. Fehlt ein Teil, hat er sich seit dem Absturz erkennbar verändert oder ist nicht sicher, ob er zu diesem Backup gehört, ändert ACEM nichts und nennt ihn. Das automatische Aufräumen lässt solche Backups liegen. Geprüft ist das mit hart beendetem ACEM, nicht mit einem echten Stromausfall.
+- **Reste abgebrochener Installationen:** Bricht eine Installation ab, bleibt im ACE-Ordner ein Zwischenordner liegen, der mehrere GB groß sein kann. ACEM vergleicht ihn beim nächsten Start im Hintergrund mit der ursprünglichen Datei und räumt ihn weg, wenn es alles darin dort noch genauso gibt. Sonst bleibt er liegen, und ACEM nennt ihn unter „Backups & Speicher“.
+- **Beschädigte ZIP-Datei:** Zeigt sich der Schaden erst beim Entpacken, sagt ACEM jetzt auch dann „Die ZIP-Datei ist beschädigt.“ Bisher stand dort ein englischer technischer Text. Geändert wird wie bisher nichts, die übrigen Dateien einer Auswahl werden installiert.
+- **Runden werden nachgespeichert:** Ist die Rundendatei am Rundenende gesperrt oder das Laufwerk voll, merkt sich ACEM die Runde und speichert sie nach, sobald es geht. Zeit, Gültigkeit und Reihenfolge bleiben erhalten, auch über mehrere Runden. Die laufende Runde wird weiter aufgezeichnet. Solange etwas wartet, steht das unten in der Fußzeile und über den Rundenzeiten. Beim Schließen versucht ACEM es noch einmal und fragt dich, falls es wieder nicht klappt. Bisher wurde so eine Runde unklar oder fehlte ganz. Die Grenze: Stürzt ACEM oder der PC ab, während noch Runden warten, sind diese Runden weg.
+
 ## v0.30 – Neue Session-Seite
 
 - **Auto und Strecke:** Beide Karten sind jetzt ganz anklickbar und heben sich hervor, wenn du mit der Maus oder der Tastatur darauf bist. Sie zeigen Ausführung, Leistung und Lackierung, deine Runden und die Bestzeit mit genau diesem Auto.
