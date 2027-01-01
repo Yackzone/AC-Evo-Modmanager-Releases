@@ -2,13 +2,13 @@
 
 Verwaltet deine Mods für **Assetto Corsa EVO** unter Windows, bereitet Training und Rennen vor und zeichnet deine Rundenzeiten auf. Bis v0.23 hieß das Programm „AC EVO Modmanager“. Oberfläche auf Deutsch, Englisch und Spanisch.
 
-*Mod manager, session launcher and lap logbook for Assetto Corsa EVO. The interface is available in English, German and Spanish. Download `ACEM-v0.32.exe` from [Releases](../../releases/latest) and run it, no installation needed. A welcome screen guides you through the setup when you start ACEM for the first time.*
+*Mod manager, session launcher and lap logbook for Assetto Corsa EVO. The interface is available in English, German and Spanish. Download `ACEM-v0.33.exe` from [Releases](../../releases/latest) and run it, no installation needed. A welcome screen guides you through the setup when you start ACEM for the first time.*
 
 Dieses Repository enthält die Downloads und Versionshinweise. Der Quellcode ist nicht öffentlich.
 
 ## Download
 
-Die neueste Version gibt es unter [Releases](../../releases/latest): `ACEM-v0.32.exe` herunterladen und starten. Keine Installation nötig. Windows SmartScreen kann beim ersten Start nachfragen, weil die EXE nicht signiert ist.
+Die neueste Version gibt es unter [Releases](../../releases/latest): `ACEM-v0.33.exe` herunterladen und starten. Keine Installation nötig. Windows SmartScreen kann beim ersten Start nachfragen, weil die EXE nicht signiert ist.
 
 **Beim ersten Start** zeigt der Willkommensbildschirm, ob ACEM das Spiel und deinen Mods-Ordner gefunden hat. Dort legst du die wichtigsten Einstellungen fest. Gespeichert wird erst mit „Los geht’s“.
 
@@ -46,6 +46,7 @@ Die neueste Version gibt es unter [Releases](../../releases/latest): `ACEM-v0.32
 ## Bekannte Einschränkungen
 
 - Lass ACEM offen und bleib im Hauptmenü des Spiels, bis die Auswahl übernommen ist. Klickst du vorher weiter, bricht die Übergabe ab. Modus, Auto und Strecke können dann schon gesetzt sein, die übrigen Einstellungen noch nicht
+- Abweichungen von deiner Auswahl erkennt ACEM nur, wenn AC EVO sie meldet. Wirf vor dem Losfahren einen kurzen Blick auf Auto, Strecke und Wetter
 - Kein VR-Start, er ist noch nicht verlässlich getestet
 - Ausführungen und Lackierungen von Mod-Fahrzeugen sind noch nicht gezielt im Spiel geprüft
 - ACE UI App Loader und Spielintegration ersetzen dieselbe Spieldatei, nur eines von beiden kann wirken

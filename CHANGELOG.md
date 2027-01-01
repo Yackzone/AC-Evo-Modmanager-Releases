@@ -2,6 +2,11 @@
 
 Alle Versionen von ACEM (bis v0.24: AC EVO Modmanager), die neueste oben.
 
+## v0.33 – Innen aufgeräumt
+
+- **Übergabe ans Spiel abgesichert:** Erkennt ACEM während der Übergabe, dass Modus, Auto, Ausführung oder Lackierung im Spiel nicht zu deiner Auswahl passen, startet die Session nicht von selbst, und ACEM sagt Bescheid. Ohne gewähltes Datum bleibt der Tag stehen, der im Spiel eingestellt war. ACEM richtet die Spielintegration dafür einmal neu ein.
+- **Aufgeräumt:** Der Programmcode rund um die Rundenzeiten und die Spielintegration ist neu geordnet. Für dich ändert sich dadurch nichts, deine Runden bleiben, wie sie sind.
+
 ## v0.32 – Wetter im Rennen
 
 - **„Nur EVO starten“:** Neben „AC EVO starten“ steht auf jeder Seite ein Haken. Ist er gesetzt, startet das Spiel ohne deine Auswahl. ACEM richtet dann nichts ein und entfernt nichts. Er bleibt gesetzt, bis du ihn wegnimmst. Er ersetzt „Beim Spielstart übernehmen“ unter der Session. Wer das ausgeschaltet hatte, findet den Haken gesetzt.
