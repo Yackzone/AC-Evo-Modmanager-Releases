@@ -2,6 +2,21 @@
 
 Alle Versionen von ACEM (bis v0.24: AC EVO Modmanager), die neueste oben.
 
+## v0.32 – Wetter im Rennen
+
+- **„Nur EVO starten“:** Neben „AC EVO starten“ steht auf jeder Seite ein Haken. Ist er gesetzt, startet das Spiel ohne deine Auswahl. ACEM richtet dann nichts ein und entfernt nichts. Er bleibt gesetzt, bis du ihn wegnimmst. Er ersetzt „Beim Spielstart übernehmen“ unter der Session. Wer das ausgeschaltet hatte, findet den Haken gesetzt.
+- **Spielintegration nur mit deinem Ja:** Ist sie noch nicht eingerichtet, fragt ACEM beim Klick auf „AC EVO starten“: „Einrichten und starten“, „Nur EVO starten“ oder „Abbrechen“. Einrichten kannst du sie auch unten links und in den Einstellungen. Nach „Spielintegration entfernen“ kommt sie nicht von selbst wieder.
+- **„Session gleich starten“** steht jetzt in den Einstellungen neben „Ladebildschirm zeigen“. Deine Einstellung bleibt erhalten.
+- **Wetter:** Es gibt nur noch eine Wahl. Ein Klick auf Bild und Name des gewählten Wetters öffnet die acht Bilder. „Verlauf“ bleibt daneben.
+- **Streckengrafik im Ladebildschirm:** Die Strecke ist jetzt eine einzelne Linie in der Mitte der Fahrbahn. Bisher war es der Rand. Der Punkt fährt nur, wenn die Strecke eine geschlossene Runde ergibt, und dann gleichmäßig. Sonst steht dort das Streckenbild ohne Punkt.
+- **Wetter, Grip und Uhrzeit im Rennen:** Unter „Rennen“ stellst du jetzt dieselben Bedingungen ein wie unter „Training“, nur ohne Dauer. ACEM übergibt sie ans Spiel. Training und Rennen einer Session teilen sich die Werte. **Gespeicherte Rennen starten damit mit den Bedingungen ihrer Session** und nicht mehr mit denen aus dem Spielmenü. Eine leere Startzeit nimmt weiter die Uhrzeit aus dem Spiel. Erkennt ACEM, dass AC EVO etwas davon nicht übernommen hat, startet das Rennen nicht von selbst, und ACEM sagt es dir. In der Sessionliste und im Ladebildschirm stehen die Bedingungen jetzt auch beim Rennen, im Ladebildschirm sind es Startzeit, Wetter und Grip.
+- **Mehr Platz auf der Session-Seite:** Die Leiste unten erscheint nur noch, wenn sie etwas zu sagen hat.
+- **Training oder Rennen:** Neue Runden merken sich, in welcher Session sie gefahren sind. „Alle Runden“ und der CSV-Export haben dafür eine Spalte. Ist es nicht eindeutig oder ist die Runde älter, steht dort „—“.
+- **Einführungsrunde:** Beginnt eine Trainingsrunde in der Box oder Boxengasse, heißt sie jetzt so. Bisher stand sie meist als „Ungültig“ da. Sie zählt nicht für Bestzeit, Schnitt, Konstanz und Sektoren. Alte Runden bleiben, wie sie sind.
+- **Startgrip:** Bisher stand bei jeder Runde „Grün“, auch wenn das Spiel gar keinen Startgrip gemeldet hat. Jetzt steht dort „—“, und ohne Werte fehlt die Spalte.
+- **Lufttemperatur:** Neue Runden bekommen die Temperatur der Luft am Rundenende. Die Spalte heißt jetzt „Luft“. Den Asphalt zeigt ACEM nicht mehr, weil das Spiel dafür bisher immer genau 30 °C gemeldet hat. Im CSV bleibt die Spalte stehen, aber leer.
+- **Diagnose für die Rundenzeiten:** Der Schalter in den Einstellungen hieß bisher „Diagnose für die letzte Rennrunde“. Die Datei enthält jetzt auch Art der Session, Startgrip und Temperaturen.
+
 ## v0.31 – Besser geschützt bei Abbrüchen
 
 - **Neue ACEM-Version:** Der Hinweis steht jetzt auch links in der Leiste über „Spielintegration“, in Lila und auf jeder Seite. Ein Klick öffnet die Release-Seite, ACEM lädt weiterhin nichts selbst. Mit dem X blendest du ihn für genau diese Version aus, bei der nächsten kommt er wieder. In den Einstellungen bleibt er stehen.
